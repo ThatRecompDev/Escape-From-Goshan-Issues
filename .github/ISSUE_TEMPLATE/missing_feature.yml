@@ -1,0 +1,28 @@
+name: Missing feature
+description: Something that should be in the game and is not there yet
+labels: ["missing feature", "player reported"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is missing?
+      description: One thing an issue. Please search the open issues first.
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How should it work?
+      description: Describe it in your own words. No files or code of the original game, please.
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Offline or online?
+      options:
+        - Offline
+        - Online
+        - Both
+    validations:
+      required: true
