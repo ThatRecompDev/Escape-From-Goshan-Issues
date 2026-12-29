@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A question, or help with installing
+    url: https://discord.gg/JapuTBrDDP
+    about: Ask in our Discord. The tracker is for bugs and missing features.
