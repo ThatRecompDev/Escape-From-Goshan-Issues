@@ -1,0 +1,71 @@
+name: Bug
+description: Something does not work as it should
+labels: ["bug", "player reported"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please search the open issues first, and report one bug at a time.
+        **This page is public.** Take names, e-mail addresses and file paths out of your text, logs and pictures.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens?
+      description: And what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it too?
+      placeholder: |
+        1. Start an offline raid on Factory
+        2. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Offline or online?
+      options:
+        - Offline
+        - Online
+        - Both
+        - In the launcher
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of the game
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options:
+        - Windows
+        - Linux
+        - Steam Deck
+        - macOS
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Graphics card, processor and memory
+  - type: textarea
+    id: extra
+    attributes:
+      label: Pictures, clips or log
+      description: The log is `game.log`, beside the game. No files of the original game, please.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send it
+      options:
+        - label: I searched the open issues.
+          required: true
+        - label: There is no private information and no original game file in this report.
+          required: true
