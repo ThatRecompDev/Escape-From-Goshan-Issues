@@ -46,9 +46,13 @@ body:
       label: System
       options:
         - Windows
+        - Windows handheld
         - Linux
-        - Steam Deck
-        - macOS
+        - Linux handheld
+        - Steam Deck (not tested by us yet)
+        - macOS on Apple silicon (not tested by us yet)
+        - Nintendo Switch 2 with homebrew
+        - PS5 with homebrew
     validations:
       required: true
   - type: input
